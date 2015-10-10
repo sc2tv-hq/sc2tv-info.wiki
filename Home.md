@@ -7,9 +7,20 @@
 ## Разделы
 
 1. [Основные понятия.](https://github.com/ywnklme/sc2tv-info/wiki/%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D0%BD%D1%8B%D0%B5-%D0%BF%D0%BE%D0%BD%D1%8F%D1%82%D0%B8%D1%8F)
-  1. [Мастер-стример.](Основные понятия#master-streamer)
-  2. [Соревнование мастер стримеров.](Основные понятия#master-streamer-competition)
-  3. [Баллы мастер-стримера.](Основные понятия#master-streamer-points)
+  * [Мастер-стример.](Основные понятия#master-streamer)
+  * [Соревнование мастер стримеров.](Основные понятия#master-streamer-competition)
+  * [Баллы мастер-стримера.](Основные понятия#master-streamer-points)
+  * [Пекоины.](Основные понятия#pecoins)
+  * [Подписка.](Основные понятия#subscription)
+  * [Бонусы подписчика за подписку.](Основные понятия#subscriber-bonuses)
+  * [Саппорт.](Основные понятия#support)
+  * [Майлстоуны.](Основные понятия#milestones)
+  * [Баллы майлстоунов.](Основные понятия#milestone-points)
+  * [Рейтинг трансляции.](Основные понятия#stream-rating)
+  * [Опыт.](Основные понятия#experience)
+  * [Бонусы на сайте.](Основные понятия#site-bonuses)
+  * [Прямые переводы.](Основные понятия#direct-transfers)
+
 
 2. [Система мастер стримеров.](https://github.com/ywnklme/sc2tv-info/wiki/%D0%A1%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0-%D0%BC%D0%B0%D1%81%D1%82%D0%B5%D1%80-%D1%81%D1%82%D1%80%D0%B8%D0%BC%D0%B5%D1%80%D0%BE%D0%B2)
   1. [Соревнование мастер стримеров и определение победителей.](https://github.com/ywnklme/sc2tv-info/wiki/%D0%A1%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0-%D0%BC%D0%B0%D1%81%D1%82%D0%B5%D1%80-%D1%81%D1%82%D1%80%D0%B8%D0%BC%D0%B5%D1%80%D0%BE%D0%B2#1-%D0%A1%D0%BE%D1%80%D0%B5%D0%B2%D0%BD%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BC%D0%B0%D1%81%D1%82%D0%B5%D1%80-%D1%81%D1%82%D1%80%D0%B8%D0%BC%D0%B5%D1%80%D0%BE%D0%B2-%D0%B8-%D0%BE%D0%BF%D1%80%D0%B5%D0%B4%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BF%D0%BE%D0%B1%D0%B5%D0%B4%D0%B8%D1%82%D0%B5%D0%BB%D0%B5%D0%B9)
